@@ -9,7 +9,7 @@ import Link from 'next/link';
  
 // Developer note: This site name appears in page titles and social metadata.
 const name = 'Travis D.';
-export const siteTitle = 'Next.js Sample Website';
+export const siteTitle = 'Travis D. - NextJs Blog';
  
 
 //className={`backBlue maintainBackBlue`}>
@@ -18,6 +18,11 @@ export default function Layout({ children, home }) {
   return (
     <div className={styles.container} maintainbackblue > 
     <div className={`backBlue maintainBackBlue`}>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet"/> 
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+AU+SA+Guides&display=swap" rel="stylesheet"/>
       <Head >
         {/* Developer note: These meta tags help with SEO and social sharing previews. */}
         <link rel="icon" href="/favicon.ico" />
@@ -33,6 +38,11 @@ export default function Layout({ children, home }) {
             'https://nextjs.org/static/nextjs-logo.svg',
           )}`}
         />
+
+          
+
+
+
         <meta name="og:title" content={siteTitle} />
         <meta name="twitter:card" content="summary_large_image" />
       </Head>
@@ -48,7 +58,7 @@ export default function Layout({ children, home }) {
               width={144}
               alt=""
             />
-            <h1 className={`${global.heading2Xl} txtYellow maintainTxtYellow txtDropShadow maintainTxtDrop ${utilStyles.maintainYellowTxtOverride}`}>{name}</h1>
+            <h1 className={`${global.heading2Xl} playwrite-au-sa-guides-regulartxtYellow maintainTxtYellow txtDropShadow maintainTxtDrop ${utilStyles.maintainYellowTxtOverride}`}>{name}</h1>
           </>
         ) : (
           <>

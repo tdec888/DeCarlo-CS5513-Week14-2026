@@ -18,6 +18,22 @@ body {
   font-size: 18px;
   background-color:black;
 }
+
+
+.open-sans-font {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "width" 100;
+}
+
+.playwrite-au-sa-guides-regular {
+  font-family: "Playwrite AU SA Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
  
 * {
   box-sizing: border-box;
@@ -61,11 +77,11 @@ img {
 
 @keyframes colorChangeDrkBlue {
   from {background-color: rgb(145, 242, 255);}
-  to {background-color:rgb(1, 62, 70)}
+  to {background-color:rgb(2, 112, 127)}
 }
 
 @keyframes colorChangeLtBlue{
-  from {background-color: rgb(1, 62, 70)}
+  from {background-color: rgb(2, 112, 127)}
   to {background-color:rgb(145, 242, 255)}
 }
 
@@ -130,14 +146,18 @@ img {
 }
 
 .maintainBackBlue {
-  background-color: rgb(1, 62, 70);
+  background-color: rgb(2, 112, 127)
 }
 .maintainbackblue {
-  background-color: rgb(1, 62, 70);
+  background-color: rgb(2, 112, 127)
 }
 
 .maintainBackLtBlue {
   background-color: rgb(145, 242, 255);
+}
+
+a {
+  color: black;
 }
 
 .maintainYellowTxt {

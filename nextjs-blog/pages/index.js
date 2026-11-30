@@ -34,13 +34,13 @@ export default function Home({ allPostsData }) {
 
       <Head>
 
-        <title>{siteTitle}</title>
+        <title className={`playwrite-au-sa-guides-regular`}>{siteTitle}</title>
       </Head>
       
 
         <section className={`dropShadow maintainForeWhite `}>
 
-          <section className={`${utilStyles.headingMd} foreWhite`}>
+          <section className={`${utilStyles.headingMd} foreWhite open-sans-font`}>
 
             <p>My name is Travis and I am presently studying web development at the Santa Rosa Junior College.</p>
 
