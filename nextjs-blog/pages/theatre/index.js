@@ -108,7 +108,7 @@ export default function Home({ theatres }) {
             
           </ul>
         </section>
-        <h6>API Data Reference Located <a href="https://dev-de-carlo-cs-5513-week-11.pantheonsite.io/wp-json/wp/v2/theatre">here</a></h6>
+        <h6>API Data Reference Located <a href="https://dev-de-carlo-cs-5513-week-11.pantheonsite.io/wp-json/wp/v2/rating">here</a></h6>
                 <div >
           <a href="/">← Back to home</a>
         </div>
