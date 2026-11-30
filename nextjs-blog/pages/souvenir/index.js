@@ -18,7 +18,7 @@ import { fetchJson } from '../../lib/jsonFetcher';
 
 
 export async function getStaticProps() {
-const souvenirUrl = "https://dev-de-carlo-cs-5513-week-11.pantheonsite.io/wp-json/wp/v2/souvenir";
+const souvenirUrl = "https://dev-de-carlo-cs-5513-week-11.pantheonsite.io/wp-json/wp/v2/gift";
 
 const souvenir = await fetchJson(souvenirUrl);
   // Call the JSON data helper to fetch all post metadata for the homepage list.
@@ -37,8 +37,8 @@ export function Souvenir({ souvenir }) {
     <ul>
       {souvenir.map((souvenir) => (
         <li key={souvenir.id}>
-            {souvenir.acf.souvenir} <br/> 
-           <ul><li> {souvenir.acf.description}</li></ul>
+            {souvenir.acf.gift_name} <br/> 
+           <ul><li> {souvenir.acf.gift_description}</li></ul>
 
         </li>
 

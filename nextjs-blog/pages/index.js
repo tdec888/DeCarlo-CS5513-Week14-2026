@@ -61,6 +61,28 @@ export default function Home({ allPostsData }) {
 
         <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
 
+      <h2 className={utilStyles.headingLg}>PHP Generated API Links</h2>
+
+      <ul>
+        <li>
+          <a href="/movies/phpIndex">Movies</a> 
+
+
+        </li>
+        <li>
+          <a href="/snacks/phpIndex">Snacks</a>
+        </li>
+
+                <li>
+          <a href="/theatre/phpIndex">Theatre</a>
+        </li>
+
+                <li>
+          <a href="/souvenir/phpIndex">Souvenirs</a>
+        </li>
+      </ul>
+
+
       <h2 className={utilStyles.headingLg}>Custom API Links</h2>
       <ul>
         <li>
@@ -73,11 +95,11 @@ export default function Home({ allPostsData }) {
         </li>
 
                 <li>
-          <a href="/snacks">Theatre</a>
+          <a href="/theatre">Theatre</a>
         </li>
 
                 <li>
-          <a href="/snacks">Souvenirs</a>
+          <a href="/souvenir">Souvenirs</a>
         </li>
       </ul>
 
